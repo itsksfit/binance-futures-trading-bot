@@ -7,7 +7,6 @@ This is a Python-based CLI trading bot that places **MARKET** and **LIMIT** orde
 The application follows a clean modular structure with separation of concerns and includes a user confirmation step before executing trades to prevent accidental orders.
 
 ---
-
 ## 🏗 Architecture
 
 The project is structured into multiple layers:
